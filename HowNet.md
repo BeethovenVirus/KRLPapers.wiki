@@ -27,3 +27,5 @@ HowNet 秉承还原论思想，认为词汇/词义可以用更小的语义单位
 参考资料：
 - 刘知远：在深度学习时代用HowNet搞事情
 - https://www.jiqizhixin.com/articles/2018-01-09-2
+- HowNet知识系统共同发明人董强：THUKC语言与常识知识库——OpenHowNet
+- https://www.jiqizhixin.com/articles/2019-02-01-10
